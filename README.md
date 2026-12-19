@@ -275,13 +275,20 @@ Class planning overview is accessible from Home (current class) and Manage class
 - After sharing, verify the file in the school OneDrive folder before selecting **Confirm saved to school OneDrive**. A cancelled share is not recorded as a confirmed backup. If app locking closes the panel during sharing, the exported file may be saved without confirmation; check OneDrive directly. No promise of automatic upload or sync.
 - Regression and targeted simulated-share tests passed (unchanged file contents, JSON-to-text fallback, cancellation, no automatic download, manual confirmation, privacy and unsupported-share handling). Actual Safari/iPadOS share target availability, Files and OneDrive accounts, printing, and file recovery must be checked with fictional records. Live application unchanged.
 
-## 3.28.3 — compact backup and export controls (testing only)
+## 3.28.4 — compact backup and export controls (testing only)
 - The main backup panel now shows approved destination, last confirmed backup and one primary Save backup action for standard backups. The standard (readable) format is the initial preference, consistent with the requested school OneDrive workflow; it is only suitable with Trust approval. Encrypted backup preparation and explicit user passphrase remain available under Advanced options. Preference is saved with the workspace and kept for an academic-year reset.
 - The standard backup payload is prepared locally upon opening the panel; pressing Save backup opens the native share sheet directly, if supported. Confirmation is hidden until the share sheet succeeds or a user explicitly requests a download; confirm only after verifying the file in the school Microsoft account. Cancellation does not count as a backup.
 - Cover PDFs and history exports use a matching compact share panel. Explicit download fallback is moved under Advanced options (expanded if native sharing is unsupported). The fallback warning is unchanged. No automatic sensitive-file downloads.
 - The "School OneDrive" label describes the approved destination, not a verified file provider or linked account. iPadOS requires the OneDrive integration in Files; ClassView cannot override OS or school restrictions.
 - Existing mocked-DOM regression and security tests and new compact-export tests passed using fictional records: direct share, preference persistence, encrypted backup contents, standard backup validation, no unsolicited download, post-share confirmation. Real iPad appearance and share destinations need acceptance testing. Live deployment unchanged.
 
-### 3.28.3 testing
+### 3.28.4 testing
 - Local line-style pupil flag symbols, PP flag, no-cold-call symbol, searchable symbol picker, optional colour and badge preview. Existing custom glyphs remain available.
 - No changes to network access or backup format. Use the separate fictional restore file only in the testing workspace.
+
+### 3.28.4 testing
+- Smaller live toolbar with local line icons and compact Undo.
+- Lesson pupil panel now shows only Lesson actions and Strategies. Movement reasons are a separate selection; the timer and return action remain available.
+- Details, editing and individual timer settings are available from class management. Restorative conversations remain available in follow-ups and administrative pupil support. Automatic removal follow-ups are unchanged.
+- Large random-pupil panel with answer action, read-only strategies and pick again.
+- No backup, storage, privacy or network policy changes. Verified with the original fictional ten-class restore and simulated regression tests; visual Safari/iPad testing remains necessary.
