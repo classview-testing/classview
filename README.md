@@ -316,3 +316,6 @@ Do not install this testing release on a live pupil-data workspace. School appro
 
 ## 3.30.1 testing — AI diagnostics
 Worker 0.2.1 normalises harmless line spacing around the exact [FACTS] token, still rejects extra or missing tokens, markup and links, and allows more generation tokens. ClassView reports a specific controlled error for network, authentication, rate limit, invalid frame, inference or configuration; keeps local draft unchanged on failure. No new data fields, connections or security exceptions.
+
+## 3.30.2 testing — AI button feedback
+Every tap provides visible feedback, prompts for missing code, and reports local preparation, connection or merge failure. Existing manual edits require a second deliberate tap rather than a nested popup. No Worker or security changes.
