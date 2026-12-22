@@ -275,32 +275,41 @@ Class planning overview is accessible from Home (current class) and Manage class
 - After sharing, verify the file in the school OneDrive folder before selecting **Confirm saved to school OneDrive**. A cancelled share is not recorded as a confirmed backup. If app locking closes the panel during sharing, the exported file may be saved without confirmation; check OneDrive directly. No promise of automatic upload or sync.
 - Regression and targeted simulated-share tests passed (unchanged file contents, JSON-to-text fallback, cancellation, no automatic download, manual confirmation, privacy and unsupported-share handling). Actual Safari/iPadOS share target availability, Files and OneDrive accounts, printing, and file recovery must be checked with fictional records. Live application unchanged.
 
-## 3.29.0 — compact backup and export controls (testing only)
+## 3.29.1 — compact backup and export controls (testing only)
 - The main backup panel now shows approved destination, last confirmed backup and one primary Save backup action for standard backups. The standard (readable) format is the initial preference, consistent with the requested school OneDrive workflow; it is only suitable with Trust approval. Encrypted backup preparation and explicit user passphrase remain available under Advanced options. Preference is saved with the workspace and kept for an academic-year reset.
 - The standard backup payload is prepared locally upon opening the panel; pressing Save backup opens the native share sheet directly, if supported. Confirmation is hidden until the share sheet succeeds or a user explicitly requests a download; confirm only after verifying the file in the school Microsoft account. Cancellation does not count as a backup.
 - Cover PDFs and history exports use a matching compact share panel. Explicit download fallback is moved under Advanced options (expanded if native sharing is unsupported). The fallback warning is unchanged. No automatic sensitive-file downloads.
 - The "School OneDrive" label describes the approved destination, not a verified file provider or linked account. iPadOS requires the OneDrive integration in Files; ClassView cannot override OS or school restrictions.
 - Existing mocked-DOM regression and security tests and new compact-export tests passed using fictional records: direct share, preference persistence, encrypted backup contents, standard backup validation, no unsolicited download, post-share confirmation. Real iPad appearance and share destinations need acceptance testing. Live deployment unchanged.
 
-### 3.29.0 testing
+### 3.29.1 testing
 - Local line-style pupil flag symbols, PP flag, no-cold-call symbol, searchable symbol picker, optional colour and badge preview. Existing custom glyphs remain available.
 - No changes to network access or backup format. Use the separate fictional restore file only in the testing workspace.
 
-### 3.29.0 testing
+### 3.29.1 testing
 - Smaller live toolbar with local line icons and compact Undo.
 - Lesson pupil panel now shows only Lesson actions and Strategies. Movement reasons are a separate selection; the timer and return action remain available.
 - Details, editing and individual timer settings are available from class management. Restorative conversations remain available in follow-ups and administrative pupil support. Automatic removal follow-ups are unchanged.
 - Large random-pupil panel with answer action, read-only strategies and pick again.
 - No backup, storage, privacy or network policy changes. Verified with the original fictional ten-class restore and simulated regression tests; visual Safari/iPad testing remains necessary.
 
-### 3.29.0 testing
+### 3.29.1 testing
 - Plain X with a 44px accessible hit target.
 - Out-of-class back navigation separated from movement reason buttons.
 - No changes to stored data or lesson workflows.
 
-### 3.29.0 testing — configurable school procedures
+### 3.29.1 testing — configurable school procedures
 - Settings > School procedures: choose each procedure, enable it, set display name and reminder-only, HTTPS website, supported app deep link or Apple Shortcut name. Register reminders are enabled by default; SI, IR, Missing and Support card are opt-in. No school-specific destinations are included.
 - W2 offers configured IR workflow; serious incident is a distinct immediate removal, not synthetic warnings. Both use the existing automatic restorative preference.
 - Missing (previously in school) and late arrival are explicit attendance choices. Local attendance is not the official register; late/correction reminders can create follow-up tasks. Missing pupils are not silently cleared by Mark all present.
 - Support-card movements have neutral elapsed timing. No automatic external submission or pupil-data parameters. Launching a link does not confirm completion.
 - Previous backup format and offline policy remain unchanged; annual reset keeps procedure configuration, full reset removes it. Use only approved generic links/shortcuts. Actual app deep-link/Shortcut launch behaviour depends on the iPad and needs manual testing.
+
+### 3.29.1 testing
+Separate immediate-removal reasons, clear manual confirmation of external school procedures (opening is not submission), clipboard follow-up icon, Insights spacing and native Pencil/Scribble-friendly text fields. Test with fictional data only. No pupil data added to external links.
+
+
+## 3.30.0 testing — optional AI email assistant
+Fictional data only. Install the accompanying CF Worker 0.2.0 (replace code, retain AI binding and existing LAB_ACCESS_CODE secret). The existing lab remains available. In a restorative conversation, open Draft email, choose recipient/tone/length and optional notes, then use Improve wording with AI. Enter the existing access code once per app session. Disconnect clears it, as does locking/reloading. The standard draft works offline and on failure.
+The external request contains only three allowlisted generic values (recipient role, tone, length); no pupil names, warning reasons, notes, class, identifiers, actual email, or school-specific details. A generic wording frame is validated at Worker and browser, then merged with the existing locally generated factual paragraphs, greeting and sign-off. Check every draft manually; AI cannot summarise the contents of private notes or establish the facts. No automatic email sending. The CSP now permits a single exact HTTPS Worker endpoint; no other fetch destinations. The Worker accepts the testing GitHub Pages origin (origin is shared by its repositories, not path-specific), requires the existing access code and rejects other input fields. This is not a guarantee against malicious changes to deployed code. Cloudflare sees network metadata, access authentication and generic selections. No new storage or backup fields.
+Do not install this testing release on a live pupil-data workspace. School approval and a further security review would be required before enabling external AI in a live release.
