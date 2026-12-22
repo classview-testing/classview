@@ -319,3 +319,6 @@ Worker 0.2.1 normalises harmless line spacing around the exact [FACTS] token, st
 
 ## 3.30.2 testing — AI button feedback
 Every tap provides visible feedback, prompts for missing code, and reports local preparation, connection or merge failure. Existing manual edits require a second deliberate tap rather than a nested popup. No Worker or security changes.
+
+## 3.30.3 testing — follow-up scrolling and automatic AI drafting
+Follow-up reviews and conversations opened from Follow-ups use a full-screen non-modal work surface; background content is inert until closed and list scroll position is restored. The action confirmation dialog stays separate. Connect to AI once per session; subsequent drafts automatically use the validated generic frame, cached in memory per recipient/tone/length. Manual edits are protected and standard email remains usable on failure. No Worker or external data changes.
