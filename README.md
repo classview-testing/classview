@@ -323,7 +323,7 @@ Every tap provides visible feedback, prompts for missing code, and reports local
 ## 3.30.3 testing — follow-up scrolling and automatic AI drafting
 Follow-up reviews and conversations opened from Follow-ups use a full-screen non-modal work surface; background content is inert until closed and list scroll position is restored. The action confirmation dialog stays separate. Connect to AI once per session; subsequent drafts automatically use the validated generic frame, cached in memory per recipient/tone/length. Manual edits are protected and standard email remains usable on failure. No Worker or external data changes.
 
-## 3.35.8 combined testing release — read this first
+## 3.35.12 combined testing release — read this first
 
 This is a fictional-data testing release, not approval for live pupil records.
 
@@ -332,7 +332,7 @@ This is a fictional-data testing release, not approval for live pupil records.
 3. In ClassView, open Settings > Communication & AI > Edit. Enter your existing Cloudflare access key (not a provider API token), test connection, customise names/greetings/sign-off/client, and save. It remains saved across reloads on that browser origin. Disconnect or full workspace reset/erase clears it. It is stored in browser localStorage, not encrypted independently and not included in workspace backup. Compromised client code could read it: revoke/rotate the key if needed. Other communication preferences are in the ordinary workspace backup.
 4. Test with fictional data only. AI suggestions are opt-in per request; only fixed feature and topic enums are sent. There is no transmission of actual lesson topics, class statistics, free-text notes, warning reasons, names, photos, medical or safeguarding data in these AI requests. Email facts are merged on-device; all output is advisory and must be reviewed. Suggestions are generic, not personalised analysis. The Worker does not automatically send emails or change pupil records.
 5. The Follow-ups inbox now uses a full-width list and separate full-screen detail pages. Other panels retain their existing handling. Existing lesson planning, behaviour data, or pupil record logic is preserved. AI suggestions remain accessible in whole-class Behaviour, restorative conversation opening and support review. The AI planning assistant has been removed. Positive home contact has a local-first email composer.
-6. Verify 3.35.8 appears in Settings after reloading. Existing backups remain compatible. The app is designed to work offline without AI.
+6. Verify 3.35.12 appears in Settings after reloading. Existing backups remain compatible. The app is designed to work offline without AI.
 
 Validation: existing automated model/DOM-stub regression suite passed (seating, teaching, review, history, import, reset, encryption, revision checks, backup/restore, privacy, exports); targeted simulated tests passed for key persistence/exclusion, communication prefs, automatic drafting and caching, positive emails, manual edits, dock lifecycle, generic advice request validation and mocked Worker routes including CORS/rejection. CSP hashes and archive verified. These are logic-level simulations, not a real iPad/Safari test; the local browser executable was unavailable. No live Cloudflare requests were made using your credentials. Please verify scrolling with touch and Apple Pencil and the actual Worker response before relying on this release. No changes were published.
 
@@ -368,3 +368,15 @@ Sidebar track width transitions in 230ms with fixed icons and stable card column
 
 ## 3.35.8 — Positive home contact
 Achievement notes are multiline, up to 1000 characters, saved with the follow-up and editable in the draft. Positive AI automatically generates a positive-specific placeholder-only email frame when connected and enabled, with manual retry and offline local draft. Only recipient role, tone, length and the fixed purpose positive are transmitted. Pupil/subject names, achievement notes and signature are inserted locally. Deploy Cloudflare Worker 0.3.3 for positive email AI; 0.3.2 continues to support existing restorative/insights tools and local positive email.
+
+## 3.35.9 — Confirmation and parent email polish
+A brief bottom-centred animated confirmation appears after successfully adding a follow-up. Parent drafts use the pupil’s first name, including in the subject and occurrences of the pupil’s full name in selected notes; saved records remain unchanged. Supportive parent drafts have a warmer greeting and closing. The compatible Worker 0.3.4 improves generic phrasing without changing the request schema; 0.3.3 remains supported.
+
+## 3.35.10 — Subject-aware email phrasing
+Email context uses the actual subject, including custom subjects, with a natural class fallback and tutor-time wording. Positive draft praise uses present tense while recorded achievements remain untouched. Compatible Worker 0.3.5 uses explicit tense and subject-neutral placeholder guidance; no subject or pupil data is sent.
+
+## 3.35.11 — Secret student rotation and positive contact
+Fair assessed-turn rotation per class (legacy history contributes); unavailable pupils remain eligible when back, no repeat while an unassessed pupil is waiting. Optional unrestricted random mode. Records and rotation included in the existing backup. Manage class → Secret student history; reset advances round without deleting records. Optional positive email queues at lesson finish only after met expectations, note and reward snapshot kept locally. No automatic sending. Every positive contact fetches its own generic AI frame, cached only per task/options in memory; no new API payload fields. Age-specific encouragement is inserted locally, GCSE preparation only for common academic subjects in Years 10–11. Worker 0.3.6 increases positive wording variety, 0.3.5 remains compatible.
+
+## 3.35.12 — Per-class Secret Student settings
+Manage class → Secret student settings. Enable/disable the teaching button and override the global home contact setting per class. Existing classes are enabled by default and inherit global email preferences. Changes apply to future draws; an existing selection can be completed using its original options. Disabling preserves all history and fair rotation. Absent/missing, removed or currently out-of-class pupils are ineligible; an unassessed pupil retains their turn. Cloudflare Worker 0.3.6 unchanged.
