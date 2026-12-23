@@ -323,7 +323,7 @@ Every tap provides visible feedback, prompts for missing code, and reports local
 ## 3.30.3 testing — follow-up scrolling and automatic AI drafting
 Follow-up reviews and conversations opened from Follow-ups use a full-screen non-modal work surface; background content is inert until closed and list scroll position is restored. The action confirmation dialog stays separate. Connect to AI once per session; subsequent drafts automatically use the validated generic frame, cached in memory per recipient/tone/length. Manual edits are protected and standard email remains usable on failure. No Worker or external data changes.
 
-## 3.35.4 combined testing release — read this first
+## 3.35.6 combined testing release — read this first
 
 This is a fictional-data testing release, not approval for live pupil records.
 
@@ -332,7 +332,7 @@ This is a fictional-data testing release, not approval for live pupil records.
 3. In ClassView, open Settings > Communication & AI > Edit. Enter your existing Cloudflare access key (not a provider API token), test connection, customise names/greetings/sign-off/client, and save. It remains saved across reloads on that browser origin. Disconnect or full workspace reset/erase clears it. It is stored in browser localStorage, not encrypted independently and not included in workspace backup. Compromised client code could read it: revoke/rotate the key if needed. Other communication preferences are in the ordinary workspace backup.
 4. Test with fictional data only. AI suggestions are opt-in per request; only fixed feature and topic enums are sent. There is no transmission of actual lesson topics, class statistics, free-text notes, warning reasons, names, photos, medical or safeguarding data in these AI requests. Email facts are merged on-device; all output is advisory and must be reviewed. Suggestions are generic, not personalised analysis. The Worker does not automatically send emails or change pupil records.
 5. The Follow-ups inbox now uses a full-width list and separate full-screen detail pages. Other panels retain their existing handling. Existing lesson planning, behaviour data, or pupil record logic is preserved. AI suggestions remain accessible in whole-class Behaviour, restorative conversation opening and support review. The AI planning assistant has been removed. Positive home contact has a local-first email composer.
-6. Verify 3.35.4 appears in Settings after reloading. Existing backups remain compatible. The app is designed to work offline without AI.
+6. Verify 3.35.6 appears in Settings after reloading. Existing backups remain compatible. The app is designed to work offline without AI.
 
 Validation: existing automated model/DOM-stub regression suite passed (seating, teaching, review, history, import, reset, encryption, revision checks, backup/restore, privacy, exports); targeted simulated tests passed for key persistence/exclusion, communication prefs, automatic drafting and caching, positive emails, manual edits, dock lifecycle, generic advice request validation and mocked Worker routes including CORS/rejection. CSP hashes and archive verified. These are logic-level simulations, not a real iPad/Safari test; the local browser executable was unavailable. No live Cloudflare requests were made using your credentials. Please verify scrolling with touch and Apple Pencil and the actual Worker response before relying on this release. No changes were published.
 
@@ -356,3 +356,9 @@ Follow-up full-screen surfaces lock and restore background scroll. Restorative c
 
 ## 3.35.4 — Independent work
 One lesson toolbar toggle. Suggested highlights from matching local pupil strategies; teacher can set priority, check-in or no highlight via pupil records and setup. Amber priority, blue check-in, green checked. Pupil actions show matching strategies and optional check-in with undo. Check-ins are temporary for the current view, not written to history or used to affect rewards. Absent, removed and away pupils are excluded; privacy mode clears the view. Planning overview and before-lesson interstitial removed; existing reminders retained and accessible in Manage class where present. No AI or Cloudflare changes.
+
+## 3.35.5 — Focus teaching
+Focus mode maximises classroom space with auto-fit, a compact room/attendance summary, privacy and exit controls, a tiny fictional-data marker, and five primary teaching controls. Attendance mode retains its register actions and return-to-teaching control. Routine status is hidden but storage errors and toilet alerts stay visible. Exit restores normal zoom and controls; choosing arrange/room leaves focus. Independent work is unchanged and active check-in totals appear in the summary. No changes to pupil data, storage format or AI.
+
+## 3.35.6 — Class launcher
+Home has a greeting, date, searchable year-ordered class cards, a conditional outstanding follow-up reminder, and class menus. Room cards show layout previews and action menus. Sidebar collapse is saved with workspace preferences; focus remains sidebar-free. Concise labels retain confidentiality and safety notices. Email drafts are local first; optional generic AI wording is manually requested and no pupil details are sent. Existing data format remains compatible.
