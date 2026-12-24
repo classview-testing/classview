@@ -395,3 +395,6 @@ Settings uses non-modal nested administration pages with labeled Back, alongside
 
 ## 3.38.0 — Teaching workflow and proactive advice (testing only)
 One Manage class route from teaching, explicit Return to lesson, restores viewport and independent check-in session for the original lesson. Restorative preparation, questions and outcomes have a clearer two-column hierarchy, one primary action, and local practical support suggestions responsive to notes. Automatic generic advice requests use fixed feature/choice/focus enums only, cache and throttle requests; built-in guidance is immediately available. No notes, names, records or derived note categories sent. No Worker update needed. Existing safeguards and storage formats unchanged.
+
+## 3.39.0 — Google Drive manual sync pilot
+Fictional data only. Add the Worker origin to your Google OAuth Web client, deploy Worker 0.3.7, then Settings > Google Drive sync. Same school Google account and strong sync-only passphrase on both devices; the token expires and is held in memory. Encrypted immutable snapshots are uploaded directly to Drive with drive.file scope. No auto merge, deletion or automatic sync. Export your own backup before loading. Concurrent divergent snapshots stop sync. Sync size limit 45 MiB plaintext; snapshot limit 500. Drive approval and real-device tests required before any real data.
