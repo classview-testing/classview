@@ -323,7 +323,7 @@ Every tap provides visible feedback, prompts for missing code, and reports local
 ## 3.30.3 testing — follow-up scrolling and automatic AI drafting
 Follow-up reviews and conversations opened from Follow-ups use a full-screen non-modal work surface; background content is inert until closed and list scroll position is restored. The action confirmation dialog stays separate. Connect to AI once per session; subsequent drafts automatically use the validated generic frame, cached in memory per recipient/tone/length. Manual edits are protected and standard email remains usable on failure. No Worker or external data changes.
 
-## 3.37.0 combined testing release — read this first
+## 3.38.0 combined testing release — read this first
 
 This is a fictional-data testing release, not approval for live pupil records.
 
@@ -392,3 +392,6 @@ System-native typography with medium headings, normal-weight row labels, restrai
 
 ## 3.37.0 — Navigation and review workflow (testing only)
 Settings uses non-modal nested administration pages with labeled Back, alongside the sidebar. Binary controls in Settings use switches; the direct switches autosave, and mixed forms retain their existing Save actions. Class management routes back to the originating launcher and room editor returns to its origin. Support review opens directly from the inbox, using a single scroll surface, concise before/during recorded metrics, expandable evidence and optional reflection, observations, explicit next-step choice and fixed Save. Existing outcomes and formal provision rules retained. Local photo headers use validated existing photo data with initials fallback and privacy guard. No changes to AI Worker 0.3.6, backup or storage formats. Test with fictional data only.
+
+## 3.38.0 — Teaching workflow and proactive advice (testing only)
+One Manage class route from teaching, explicit Return to lesson, restores viewport and independent check-in session for the original lesson. Restorative preparation, questions and outcomes have a clearer two-column hierarchy, one primary action, and local practical support suggestions responsive to notes. Automatic generic advice requests use fixed feature/choice/focus enums only, cache and throttle requests; built-in guidance is immediately available. No notes, names, records or derived note categories sent. No Worker update needed. Existing safeguards and storage formats unchanged.
