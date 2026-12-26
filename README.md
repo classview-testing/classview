@@ -437,3 +437,6 @@ Single class options control (including management), compact teaching toolbar wi
 
 ## 3.44.0 — Focus and support requests
 Configurable focus controls, compact dock, participation feedback on seats, distinct permission/decline outcomes with local notes. More forgiving local support wording; no pupil notes sent to AI. Storage format unchanged.
+
+## 3.44.1 — Teaching and inbox refinement
+Icon-only teaching header, compact floating dock, revised inbox with scheduled reviews and awaiting response split. Fictional-only free-text AI drafting is explicitly session opt-in and requires a class named Fictional; do not use real data. The new Worker is required for that optional test. Existing backup identifiers remain unchanged.
