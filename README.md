@@ -461,3 +461,7 @@ Focus mode retains the normal teaching toolbar, with a compact header and short 
 - Settings → Teaching → Rewards: switch Reward wheel and Secret student on or off independently for the workspace. Existing per-class Secret student preferences and historical events remain intact. A pending wheel draw or existing secret student is still available to resolve during that lesson. New optional preferences default to enabled, so legacy backups retain behaviour.
 - No storage key, encryption, backup or AI Worker changes. Existing 3.44.5 focus transition and bottom teaching dock are retained. Worker 0.3.12 remains compatible.
 - Test with fictional data only. JavaScript parsing and synthetic calculation/navigation checks passed; live browser and real iPad/Apple Pencil acceptance tests are still required.
+
+## 3.45.1 — Startup security hash fix (testing only)
+
+Recomputed the Content Security Policy SHA-256 for the main inline script. In 3.45.0 the prior hash prevented browsers from executing the app, including the encrypted-storage unlock handler. The restrictive policy is unchanged, and the service-worker cache version is bumped. No storage identifiers, encryption keys or workspace data are changed. Upload the replacement files to the same existing testing site; do not clear Safari website data. Both inline scripts' hashes were independently checked against the packaged HTML.
