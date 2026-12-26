@@ -465,3 +465,11 @@ Focus mode retains the normal teaching toolbar, with a compact header and short 
 ## 3.45.1 — Startup security hash fix (testing only)
 
 Recomputed the Content Security Policy SHA-256 for the main inline script. In 3.45.0 the prior hash prevented browsers from executing the app, including the encrypted-storage unlock handler. The restrictive policy is unchanged, and the service-worker cache version is bumped. No storage identifiers, encryption keys or workspace data are changed. Upload the replacement files to the same existing testing site; do not clear Safari website data. Both inline scripts' hashes were independently checked against the packaged HTML.
+
+## 3.45.2 — Compact room editor (testing only)
+
+- Dedicated top toolbar: undo/redo, independent grid and snap switches, and More. The actual local-save status and testing notice remain visible in the header shelf.
+- Bottom toolbar: add seat, add row of four, furniture, templates and fit room. The plan receives the remaining screen space.
+- Selecting an item reveals contextual size, duplicate and delete controls; furniture also has rename and 90° rotate. Furniture size supports explicit position, dimensions and rotation. Tap blank room space or Deselect to hide the contextual strip. Newly added seats/rows/furniture select automatically.
+- More: rename classroom, choose front wall, new room, switch classroom, row movement, fit width and zoom. Active row movement is indicated in the top toolbar. All existing editor capabilities remain available; changing a template or deleting a seat retains the existing confirmation.
+- No data migration, storage, AI Worker or classroom geometry changes. Existing grid and snap behavior is retained. JavaScript syntax, synthetic room UI/action tests, previous Insights checks and packaged script security hash verification passed. Real iPad layout and touch/Apple Pencil acceptance remain to be tested.
