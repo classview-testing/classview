@@ -419,3 +419,6 @@ Previous departures, configurable support teams, local Outlook drafts, explicit 
 
 ## 3.41.1 — Selection-led settings
 Grouped storage and app access, dedicated mode/passphrase screens, backup format selection, two-step acknowledged reset, steppers for bounded settings including timers and reward chances. Room menu contrast improved in light and dark appearance. Existing storage and backups remain compatible. Cloudflare Worker unchanged.
+
+## 3.42.0 — Custom support requests
+Quick reasons, icons and routing, saved recipients and pastoral groups, optional House and Tutor group CSV columns, configurable communication and history. Cloudflare Worker 0.3.9 adds strict scenario codes and natural wording; arbitrary notes never leave the device. Older Worker falls back to local drafting. Explicit sent, response and departure confirmation retained. Test fictional data only.
