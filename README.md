@@ -434,3 +434,6 @@ Back from a prepared email returns to the request form with recipient, reason an
 
 ## 3.43.0 — Teaching and workflow consolidation
 Single class options control (including management), compact teaching toolbar with lesson tools, revised pupil cards, understated empty seats, compact focus mode, shared confirmation panels and answer receipt with exact-event undo. Note-specific support wording is composed locally; unknown notes remain intact and are never transmitted. Generic AI requests retain their existing fixed scenario contract. Backup format and storage identifiers unchanged. No Cloudflare update required.
+
+## 3.44.0 — Focus and support requests
+Configurable focus controls, compact dock, participation feedback on seats, distinct permission/decline outcomes with local notes. More forgiving local support wording; no pupil notes sent to AI. Storage format unchanged.
