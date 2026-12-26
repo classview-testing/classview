@@ -440,3 +440,6 @@ Configurable focus controls, compact dock, participation feedback on seats, dist
 
 ## 3.44.1 — Teaching and inbox refinement
 Icon-only teaching header, compact floating dock, revised inbox with scheduled reviews and awaiting response split. Fictional-only free-text AI drafting is explicitly session opt-in and requires a class named Fictional; do not use real data. The new Worker is required for that optional test. Existing backup identifiers remain unchanged.
+
+## 3.44.2
+Higher contrast independent-work seats, full-width single-line dock, fictional-only AI consent inside support requests, explicit draft status and natural local fallback. Existing Worker 0.3.11 remains compatible.
