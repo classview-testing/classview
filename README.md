@@ -446,3 +446,18 @@ Higher contrast independent-work seats, full-width single-line dock, fictional-o
 
 ## 3.44.3
 Configurable pupil return reminders with per-departure thresholds and repeat snooze, stored locally alongside the movement record. No behaviour action is created. Reminders run when ClassView is open and a lesson is active. Worker 0.3.12 remains compatible.
+
+## 3.44.4
+Combine receiving permission and recording a pupil departure in one action. A separate permission-only action keeps pupils in class until they actually leave.
+
+## 3.44.5
+Focus mode retains the normal teaching toolbar, with a compact header and short geometry-based room animation respecting motion preferences. Older focus-button preference values are retained for backup compatibility but no longer hide tools.
+
+## 3.45.0 — Dedicated room editing and Insights redesign (testing only)
+
+- Room editor has its own room-only controls. Grid and snapping are independent: the visible minor grid is 2% of room width/height, with stronger 10% divisions. Edge/centre alignment guides appear during a drag; when snapping is on, furniture or seats can also align precisely to nearby objects. Row movement retains relative spacing. Rotate selected furniture by 90 degrees, resize with the existing handles, and use existing room undo/redo. Room layouts are not migrated or auto-snapped.
+- Insights has Overview, Participation, Behaviour and Seating impact, with class and reporting-period filters. The heatmap uses matching historical seat context only; dashed seats lack comparable data. Participation coverage excludes pupils marked absent. Group rates use recorded historical flags, not present-day flags. Groups with fewer than five attended pupil-lessons show no rate. Seating changes are first observed changes in stable historical context, not a retrospective edit log; comparisons require equal lesson counts and minimum comparable data. They do not establish causality.
+- Pupil insights opens a read-only right-hand panel with Summary, History and Seating, including strategies, movements, attendance, rewards and follow-ups where applicable. Existing History and restorative/support records remain accessible.
+- Settings → Teaching → Rewards: switch Reward wheel and Secret student on or off independently for the workspace. Existing per-class Secret student preferences and historical events remain intact. A pending wheel draw or existing secret student is still available to resolve during that lesson. New optional preferences default to enabled, so legacy backups retain behaviour.
+- No storage key, encryption, backup or AI Worker changes. Existing 3.44.5 focus transition and bottom teaching dock are retained. Worker 0.3.12 remains compatible.
+- Test with fictional data only. JavaScript parsing and synthetic calculation/navigation checks passed; live browser and real iPad/Apple Pencil acceptance tests are still required.
