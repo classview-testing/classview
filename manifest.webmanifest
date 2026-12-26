@@ -1,6 +1,6 @@
 {
-  "name": "ClassView Testing",
-  "short_name": "CV Testing",
+  "name": "ClassView",
+  "short_name": "ClassView",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
