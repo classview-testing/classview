@@ -422,3 +422,12 @@ Grouped storage and app access, dedicated mode/passphrase screens, backup format
 
 ## 3.42.0 — Custom support requests
 Quick reasons, icons and routing, saved recipients and pastoral groups, optional House and Tutor group CSV columns, configurable communication and history. Cloudflare Worker 0.3.9 adds strict scenario codes and natural wording; arbitrary notes never leave the device. Older Worker falls back to local drafting. Explicit sent, response and departure confirmation retained. Test fictional data only.
+
+## 3.42.1 — Support request wording and pastoral routing
+Select Pastoral then a specific configured team; matching team is suggested but must be selected explicitly. Notes move before the request question; common shorthand is expanded on-device without inventing facts. Cloudflare Worker 0.3.9 unchanged. No pupil details or notes are sent to AI.
+
+## 3.42.2 — Support request presentation
+Email subjects default to pupil initials and tutor group (class name if unavailable), e.g. RL 7T1 - Request for support. Tutor group is editable in pupil details. Distinct primary action, separated navigation and AI status, explicit confirm after opening mail, clearer draft fields. Existing generic subject preference retained. Worker 0.3.9 unchanged.
+
+## 3.42.3 — Edit an unsent support request
+Back from a prepared email returns to the request form with recipient, reason and notes selected. Updating changes the same request; manual email edits need confirmation before replacement. After opening a mail app, an explicit not-sent confirmation is required before editing. Confirmed requests remain unchanged. Includes 3.42.2 subject and button improvements.
