@@ -443,3 +443,6 @@ Icon-only teaching header, compact floating dock, revised inbox with scheduled r
 
 ## 3.44.2
 Higher contrast independent-work seats, full-width single-line dock, fictional-only AI consent inside support requests, explicit draft status and natural local fallback. Existing Worker 0.3.11 remains compatible.
+
+## 3.44.3
+Configurable pupil return reminders with per-departure thresholds and repeat snooze, stored locally alongside the movement record. No behaviour action is created. Reminders run when ClassView is open and a lesson is active. Worker 0.3.12 remains compatible.
