@@ -492,3 +492,14 @@ This visually unbranded preview is **not authority to process real pupil data**.
 - Verify privacy mode, projector display, pupil deletion/history retention, lesson recovery after closing Safari, out-of-class timers, email review before opening the school mail client, and classroom layout on iPad with touch/Apple Pencil. Confirm encrypted backup restore on a separate test installation before deleting fictional records. Avoid clearing Safari site storage.
 - Review GitHub account/repository access, 2FA, production deployment protection, dependency/service-worker updates and the impact of malicious replacement code. Client-side encryption is not protection from malicious JS executing on the same origin after unlock.
 - Syntax, synthetic room and Insights tests, four-orientation clearance checks, reset/backup-preference checks and WebCrypto round-trip/wrong-password/tamper checks passed locally. Actual Safari, real device and deployed Cloudflare acceptance are still outstanding.
+
+## 3.45.4 — Biometric compatibility check
+
+Settings → Storage & app access → Biometric compatibility check. This is an isolated compatibility experiment, not an additional unlock method for the real ClassView workspace.
+
+1. Create sample passkey using the iPad prompt. This creates a credential labelled ClassView biometric sample (fictional).
+2. Encrypt sample. Authenticate again; the WebAuthn PRF extension must return a 32-byte secret. The app uses HKDF to derive a non-extractable AES-GCM key and encrypt a fixed invented string. The credential identifier, random salt, origin/RP, IV and ciphertext are the only persisted sample metadata. No PRF output, derived key, pupil data or ClassView vault is stored by this experiment.
+3. Close and reopen ClassView (use the same address and same browser/Home Screen web app), then return to the panel and Unlock sample. A successful decrypt demonstrates the same credential can recover the encryption key on this platform. A passkey prompt alone does not establish PRF support. Touch ID or the iPad passcode may be used by the platform; the browser does not disclose which.
+4. Clear sample removes only the isolated sample's local storage entry. It does not delete the credential from Apple Passwords. Remove the sample credential manually if desired.
+
+No change to app access mode, workspace data, backups, storage format or Cloudflare Worker. The compatibility check does not implement a full production WebAuthn authentication ceremony or a recovery wrapper for the real vault. Before production migration, independently review the design, test repeated unlock/recovery, failure and cancellation, and verify a recoverable encrypted backup. Real iPad testing must establish compatibility before any pupil-vault migration.
