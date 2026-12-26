@@ -410,3 +410,12 @@ Favourites are pinned without duplicate Home cards; class ordering and selected 
 
 ## 3.40.1 — Clean Insights and restorative workflow
 One overall behaviour trend, class rows, three class metrics and focused drilldowns. Trend labels compare both first-warning and removal rates per 100 attended pupil-lessons; comparisons require at least two attended lessons and 20 attended pupil-lessons in each period. Local preparation uses linked incident reasons, earlier attended lesson history and current recorded strategies. Contact workflow presents recipient choices and keeps outstanding actions until explicitly marked contacted. Restorative email has one preferred route, optional alternate sending modes and optional note selection. AI still receives generic wording requests only; no pupil information or case-specific context transmitted. Storage, backups, manual Drive and worker unchanged. Fictional data only.
+
+## 3.40.2 — Compact Manage class and back navigation
+Grouped class organisation, seating, settings, records and import/export rows. Direct Delete class from Manage class or class-card menu shares a guarded confirmation; active lessons must end first. Shared classrooms and previous backups are retained. Return links from class-specific insights and follow-ups. Back controls use single-line labels with accessible full text. No storage, backup or Cloudflare changes. Fictional data only.
+
+## 3.41.0 — In-lesson support requests
+Previous departures, configurable support teams, local Outlook drafts, explicit sent and response confirmation, waiting times and reminders while app is open, unresolved requests carried into Follow-ups. Optional AI uses Worker 0.3.8 and only fixed enums; fallback local draft. Test with fictional data only.
+
+## 3.41.1 — Selection-led settings
+Grouped storage and app access, dedicated mode/passphrase screens, backup format selection, two-step acknowledged reset, steppers for bounded settings including timers and reward chances. Room menu contrast improved in light and dark appearance. Existing storage and backups remain compatible. Cloudflare Worker unchanged.
