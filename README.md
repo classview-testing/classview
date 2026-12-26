@@ -431,3 +431,6 @@ Email subjects default to pupil initials and tutor group (class name if unavaila
 
 ## 3.42.3 — Edit an unsent support request
 Back from a prepared email returns to the request form with recipient, reason and notes selected. Updating changes the same request; manual email edits need confirmation before replacement. After opening a mail app, an explicit not-sent confirmation is required before editing. Confirmed requests remain unchanged. Includes 3.42.2 subject and button improvements.
+
+## 3.43.0 — Teaching and workflow consolidation
+Single class options control (including management), compact teaching toolbar with lesson tools, revised pupil cards, understated empty seats, compact focus mode, shared confirmation panels and answer receipt with exact-event undo. Note-specific support wording is composed locally; unknown notes remain intact and are never transmitted. Generic AI requests retain their existing fixed scenario contract. Backup format and storage identifiers unchanged. No Cloudflare update required.
